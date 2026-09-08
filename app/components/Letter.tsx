@@ -23,7 +23,6 @@ export function Letter({ partner }: { partner?: Partner }) {
           work that proves it. */}
       <Services />
       <Presenter />
-      <Projects />
       <Closing />
     </main>
   );
